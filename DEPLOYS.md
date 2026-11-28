@@ -18,3 +18,4 @@
 | 2026-11-08 | (este commit) | automático (push no master) | Seção Família: carrossel horizontal estilo Spotify com 5 fotos, animação em cascata, hover com zoom e brilho, botões de navegação; Antes/Hoje em cards de destaque |
 | 2026-11-08 | (este commit) | automático (push no master) | Nova seção "A Jornada" (motion em canvas, 10s em loop: escadaria 3D da vida perdida à conquista); card da foto do carro corrigido para "Eu e minha filha Julia"; card Athos Tecnologia removido da seção Hoje |
 | 2026-11-28 | (este commit) | automático (push no master) | Página desvinculada da Athos Tecnologia: removidas menções no hero, seção Hoje (textos reescritos e card de clientes removido), contato, rodapé e meta keywords; docs SPEC/CONTEXT ajustados |
+| 2026-11-28 | (este commit) | automático (push no master) | Nova seção "Histórias que provam que todo mundo pode recomeçar" (Walter Casagrande, Rick Chesther, Celso Athayde) com fotos nos cards, entre Família e Para Quem |
